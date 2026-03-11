@@ -1,0 +1,21 @@
+/* Basic starter styles for lecture examples */
+:root {
+  --bg: #f7f7fc;
+  --text: #1b1b1f;
+  --accent: #2563eb;
+}
+
+html,body{
+  height:100%;
+  margin:0;
+}
+body{
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:var(--text);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+main{max-width:48rem;padding:2rem}
+h1{color:var(--accent);margin:0 0 0.5rem}
