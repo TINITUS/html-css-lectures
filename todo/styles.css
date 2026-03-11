@@ -1,0 +1,6 @@
+body{font-family:inherit}
+main{max-width:48rem;margin:1.5rem auto;padding:1rem}
+#todo-form{display:flex;gap:0.5rem;margin-bottom:1rem}
+#todo-input{flex:1;padding:0.5rem}
+#todo-list{list-style:none;padding:0}
+#todo-list li{padding:0.5rem;border:1px solid #eee;margin-bottom:0.5rem}
